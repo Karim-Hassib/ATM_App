@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\project c#\\ATMApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{49532436-33B8-489B-9A71-0608E7FB0FF0}|ATMApp\\ATMApp.csproj|d:\\project c#\\atmapp\\atmapp\\app\\atmapp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49532436-33B8-489B-9A71-0608E7FB0FF0}|ATMApp\\ATMApp.csproj|solutionrelative:atmapp\\app\\atmapp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49532436-33B8-489B-9A71-0608E7FB0FF0}|ATMApp\\ATMApp.csproj|d:\\project c#\\atmapp\\atmapp\\ui\\appscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49532436-33B8-489B-9A71-0608E7FB0FF0}|ATMApp\\ATMApp.csproj|solutionrelative:atmapp\\ui\\appscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49532436-33B8-489B-9A71-0608E7FB0FF0}|ATMApp\\ATMApp.csproj|d:\\project c#\\atmapp\\atmapp\\domain\\entities\\internaltransfer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49532436-33B8-489B-9A71-0608E7FB0FF0}|ATMApp\\ATMApp.csproj|solutionrelative:atmapp\\domain\\entities\\internaltransfer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49532436-33B8-489B-9A71-0608E7FB0FF0}|ATMApp\\ATMApp.csproj|d:\\project c#\\atmapp\\atmapp\\ui\\utility.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49532436-33B8-489B-9A71-0608E7FB0FF0}|ATMApp\\ATMApp.csproj|solutionrelative:atmapp\\ui\\utility.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49532436-33B8-489B-9A71-0608E7FB0FF0}|ATMApp\\ATMApp.csproj|d:\\project c#\\atmapp\\atmapp\\app\\entry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49532436-33B8-489B-9A71-0608E7FB0FF0}|ATMApp\\ATMApp.csproj|solutionrelative:atmapp\\app\\entry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49532436-33B8-489B-9A71-0608E7FB0FF0}|ATMApp\\ATMApp.csproj|d:\\project c#\\atmapp\\atmapp\\domain\\entities\\useraccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49532436-33B8-489B-9A71-0608E7FB0FF0}|ATMApp\\ATMApp.csproj|solutionrelative:atmapp\\domain\\entities\\useraccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 169,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Utility.cs",
+              "DocumentMoniker": "D:\\project c#\\ATMApp\\ATMApp\\UI\\Utility.cs",
+              "RelativeDocumentMoniker": "ATMApp\\UI\\Utility.cs",
+              "ToolTip": "D:\\project c#\\ATMApp\\ATMApp\\UI\\Utility.cs",
+              "RelativeToolTip": "ATMApp\\UI\\Utility.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T09:09:26.635Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Entry.cs",
+              "DocumentMoniker": "D:\\project c#\\ATMApp\\ATMApp\\App\\Entry.cs",
+              "RelativeDocumentMoniker": "ATMApp\\App\\Entry.cs",
+              "ToolTip": "D:\\project c#\\ATMApp\\ATMApp\\App\\Entry.cs",
+              "RelativeToolTip": "ATMApp\\App\\Entry.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T08:49:44.728Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UserAccount.cs",
+              "DocumentMoniker": "D:\\project c#\\ATMApp\\ATMApp\\Domain\\Entities\\UserAccount.cs",
+              "RelativeDocumentMoniker": "ATMApp\\Domain\\Entities\\UserAccount.cs",
+              "ToolTip": "D:\\project c#\\ATMApp\\ATMApp\\Domain\\Entities\\UserAccount.cs",
+              "RelativeToolTip": "ATMApp\\Domain\\Entities\\UserAccount.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T16:31:07.428Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "InternalTransfer.cs",
+              "DocumentMoniker": "D:\\project c#\\ATMApp\\ATMApp\\Domain\\Entities\\InternalTransfer.cs",
+              "RelativeDocumentMoniker": "ATMApp\\Domain\\Entities\\InternalTransfer.cs",
+              "ToolTip": "D:\\project c#\\ATMApp\\ATMApp\\Domain\\Entities\\InternalTransfer.cs",
+              "RelativeToolTip": "ATMApp\\Domain\\Entities\\InternalTransfer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T16:06:16.177Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AppScreen.cs",
+              "DocumentMoniker": "D:\\project c#\\ATMApp\\ATMApp\\UI\\AppScreen.cs",
+              "RelativeDocumentMoniker": "ATMApp\\UI\\AppScreen.cs",
+              "ToolTip": "D:\\project c#\\ATMApp\\ATMApp\\UI\\AppScreen.cs",
+              "RelativeToolTip": "ATMApp\\UI\\AppScreen.cs",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAiwEwAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T17:06:44.894Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ATMApp.cs",
+              "DocumentMoniker": "D:\\project c#\\ATMApp\\ATMApp\\App\\ATMApp.cs",
+              "RelativeDocumentMoniker": "ATMApp\\App\\ATMApp.cs",
+              "ToolTip": "D:\\project c#\\ATMApp\\ATMApp\\App\\ATMApp.cs*",
+              "RelativeToolTip": "ATMApp\\App\\ATMApp.cs*",
+              "ViewState": "AgIAAJoAAAAAAAAAAAAzwKAAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T11:48:11.452Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

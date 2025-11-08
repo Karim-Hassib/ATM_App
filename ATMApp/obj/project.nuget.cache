@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "Dq/kD6NLMZY=",
+  "success": true,
+  "projectFilePath": "D:\\project c#\\ATMApp\\ATMApp\\ATMApp.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Eng M\\.nuget\\packages\\consoletables\\2.7.0\\consoletables.2.7.0.nupkg.sha512",
+    "C:\\Users\\Eng M\\.nuget\\packages\\wcwidth\\1.0.0\\wcwidth.1.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
